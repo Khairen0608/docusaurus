@@ -37,19 +37,20 @@ function HeroBanner() {
             width="200"
             height="200"
           />
-          <span
+         <span
             className={styles.heroTitleTextHtml}
-            // eslint-disable-next-line react/no-danger
             dangerouslySetInnerHTML={{
               __html: translate({
                 id: 'homepage.hero.title',
                 message:
-                  'Build <b>optimized</b> websites <b>quickly</b>, focus on your <b>content</b>',
-                description:
-                  'Home page hero title, can contain simple html tags',
+                  'SCC Assignment', // <-- Changed title
+                description: 'Home page hero title',
               }),
             }}
           />
+          <p className="hero_subtitle" style={{marginTop: '1rem'}}>
+            Building the Future with Automation 🚀 
+          </p>
         </Heading>
         <div className={styles.indexCtas}>
           <Link className="button button--primary" to="/docs">
